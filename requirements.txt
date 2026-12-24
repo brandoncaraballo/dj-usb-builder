@@ -1,0 +1,5 @@
+PySide6>=6.6
+mutagen>=1.47
+rapidfuzz>=3.6
+pandas>=2.0
+
